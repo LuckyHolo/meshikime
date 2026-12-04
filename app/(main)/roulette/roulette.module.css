@@ -1,0 +1,169 @@
+.roulette__wrapper {
+  padding: 48px 20px;
+}
+
+.roulette__title {
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto 20px;
+}
+
+.roulette__title h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0 0 6px;
+}
+
+.roulette__title p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* 角丸を控えめ（8px）にして日本のサイトらしいスッキリした枠に */
+.roulette__main {
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: var(--background-main);
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  padding: 32px;
+}
+
+/* 1. 日本のサイトらしい横並びタブ */
+.filter__group {
+  display: flex;
+  border-bottom: 2px solid #e5e5e5;
+  margin-bottom: 28px;
+}
+
+.filter__tab {
+  flex: 1;
+  padding: 12px 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #666;
+  background: transparent;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.2s;
+}
+
+.filter__tab:hover {
+  color: var(--accent-text);
+}
+
+.filter__active {
+  color: var(--accent-text);
+  border-bottom-color: var(--accent-color);
+}
+
+/* 2. ルーレット結果表示エリア（破線をやめて実線に） */
+.slot__section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 36px;
+}
+
+.slot__box {
+  width: 100%;
+  min-height: 120px;
+  background-color: #f9f9f9;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.slot__decided {
+  background-color: var(--accent-back);
+  border-color: var(--accent-color);
+}
+
+.slot__label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent-text);
+  margin: 0 0 6px;
+}
+
+.slot__text {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0;
+}
+
+.spin__button {
+  width: 100%;
+  max-width: 280px;
+  padding: 14px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--button-text);
+  background-color: var(--accent-color);
+  border: none;
+  border-radius: 6px;
+}
+
+.spin__button:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.spin__button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* 3. 候補リスト（丸いタグをやめて1行ずつのシンプルリストに） */
+.list__section {
+  border-top: 1px solid #eeeeee;
+  padding-top: 24px;
+  min-height: 180px; /* 高さズレ防止 */
+}
+
+.list__heading {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0 0 12px;
+  padding-left: 10px;
+  border-left: 4px solid var(--accent-color); /* 日本のサイト定番の左線見出し */
+}
+
+.candidate__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.candidate__item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 4px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.candidate__item:last-child {
+  border-bottom: none;
+}
+
+.candidate__badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent-text);
+  border: 1px solid var(--accent-color);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
