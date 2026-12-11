@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-, "components/Header.jsx", "app/(main)/layout.jsx"  ],
+, "components/Header.jsx", "app/(main)/layout.jsx", "app/(main)/mypage/page.jsx"  ],
   "exclude": ["node_modules"]
 }
