@@ -1,0 +1,152 @@
+.mypage__wrapper {
+  padding: 48px 20px;
+}
+
+.mypage__title {
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto 20px;
+}
+
+.mypage__title h1 {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0 0 6px;
+}
+
+.mypage__title p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* ルーレット画面と揃えた日本のサービス風カード */
+.mypage__main {
+  max-width: 680px;
+  width: 100%;
+  margin: 0 auto;
+  background-color: var(--background-main);
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  padding: 32px;
+}
+
+/* 共通セクション見出し（緑の左線付き） */
+.section__heading {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-color);
+  margin: 0 0 16px;
+  padding-left: 10px;
+  border-left: 4px solid var(--accent-color);
+}
+
+/* 1. 基本情報テーブル風リスト */
+.profile__section {
+  margin-bottom: 36px;
+}
+
+.profile__list {
+  margin: 0;
+  border-top: 1px solid #f0f0f0;
+}
+
+.profile__row {
+  display: flex;
+  padding: 14px 4px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+
+.profile__label {
+  width: 140px;
+  font-weight: 700;
+  color: #666;
+  flex-shrink: 0;
+}
+
+.profile__value {
+  margin: 0;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+/* 2. 食の好みリスト */
+.pref__section {
+  padding-top: 8px;
+}
+
+.pref__list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+}
+
+.pref__item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 4px;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-color);
+}
+
+.pref__item:last-child {
+  border-bottom: none;
+}
+
+.pref__delete {
+  background: transparent;
+  border: 1px solid #dcdcdc;
+  color: #777;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.pref__delete:hover {
+  border-color: #ef4444;
+  color: #ef4444;
+  background-color: #fef2f2;
+}
+
+/* 好み追加フォーム */
+.pref__form {
+  display: flex;
+  gap: 10px;
+}
+
+.form__text {
+  flex: 1;
+  padding: 12px 14px;
+  font-size: 14px;
+  background-color: #f9f9f9;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.form__text:focus {
+  border-color: var(--accent-color);
+  background-color: var(--background-main);
+}
+
+.form__button {
+  background-color: var(--accent-color);
+  color: var(--button-text);
+  font-size: 14px;
+  font-weight: 700;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.form__button:hover {
+  opacity: 0.9;
+}
